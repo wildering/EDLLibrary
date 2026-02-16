@@ -1,0 +1,16 @@
+D:\G_Dragon\Wacke\WackeClient\EDL\bin\x86\Debug\netstandard2.0\Loader.deps.json
+D:\G_Dragon\Wacke\WackeClient\EDL\bin\x86\Debug\netstandard2.0\Loader.dll
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.csproj.AssemblyReference.cache
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.GeneratedMSBuildEditorConfig.editorconfig
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.AssemblyInfoInputs.cache
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.AssemblyInfo.cs
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.csproj.CoreCompileInputs.cache
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.dll
+D:\G_Dragon\Code\Wacke\WackeClient\EDL\bin\x86\Debug\netstandard2.0\Loader.deps.json
+D:\G_Dragon\Code\Wacke\WackeClient\EDL\bin\x86\Debug\netstandard2.0\Loader.dll
+D:\G_Dragon\Code\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.csproj.AssemblyReference.cache
+D:\G_Dragon\Code\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.GeneratedMSBuildEditorConfig.editorconfig
+D:\G_Dragon\Code\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.AssemblyInfoInputs.cache
+D:\G_Dragon\Code\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.AssemblyInfo.cs
+D:\G_Dragon\Code\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.csproj.CoreCompileInputs.cache
+D:\G_Dragon\Code\Wacke\WackeClient\EDL\obj\x86\Debug\netstandard2.0\Loader.dll

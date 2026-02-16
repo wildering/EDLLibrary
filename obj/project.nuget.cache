@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "dgSpecHash": "zNMHzRNVr0g=",
+  "success": true,
+  "projectFilePath": "D:\\G_Dragon\\Code\\EDLLib\\Loader.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\123\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.android-arm.runtime.native.system.io.ports\\9.0.8\\runtime.android-arm.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.android-arm64.runtime.native.system.io.ports\\9.0.8\\runtime.android-arm64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.android-x64.runtime.native.system.io.ports\\9.0.8\\runtime.android-x64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.android-x86.runtime.native.system.io.ports\\9.0.8\\runtime.android-x86.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.linux-arm.runtime.native.system.io.ports\\9.0.8\\runtime.linux-arm.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.linux-arm64.runtime.native.system.io.ports\\9.0.8\\runtime.linux-arm64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.linux-bionic-arm64.runtime.native.system.io.ports\\9.0.8\\runtime.linux-bionic-arm64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.linux-bionic-x64.runtime.native.system.io.ports\\9.0.8\\runtime.linux-bionic-x64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.linux-musl-arm.runtime.native.system.io.ports\\9.0.8\\runtime.linux-musl-arm.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.linux-musl-arm64.runtime.native.system.io.ports\\9.0.8\\runtime.linux-musl-arm64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.linux-musl-x64.runtime.native.system.io.ports\\9.0.8\\runtime.linux-musl-x64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.linux-x64.runtime.native.system.io.ports\\9.0.8\\runtime.linux-x64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.maccatalyst-arm64.runtime.native.system.io.ports\\9.0.8\\runtime.maccatalyst-arm64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.maccatalyst-x64.runtime.native.system.io.ports\\9.0.8\\runtime.maccatalyst-x64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.native.system.io.ports\\9.0.8\\runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.osx-arm64.runtime.native.system.io.ports\\9.0.8\\runtime.osx-arm64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\runtime.osx-x64.runtime.native.system.io.ports\\9.0.8\\runtime.osx-x64.runtime.native.system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\system.buffers\\4.6.1\\system.buffers.4.6.1.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\system.io.ports\\9.0.8\\system.io.ports.9.0.8.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\system.numerics.vectors\\4.6.1\\system.numerics.vectors.4.6.1.nupkg.sha512",
+    "C:\\Users\\123\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.1.2\\system.runtime.compilerservices.unsafe.6.1.2.nupkg.sha512"
+  ],
+  "logs": []
+}

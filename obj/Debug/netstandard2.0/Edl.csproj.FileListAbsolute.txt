@@ -1,0 +1,16 @@
+D:\G_Dragon\Wacke\WackeClient\EDL\bin\Debug\netstandard2.0\Edl.deps.json
+D:\G_Dragon\Wacke\WackeClient\EDL\bin\Debug\netstandard2.0\Edl.dll
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\Debug\netstandard2.0\Edl.csproj.AssemblyReference.cache
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\Debug\netstandard2.0\Edl.GeneratedMSBuildEditorConfig.editorconfig
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\Debug\netstandard2.0\Edl.AssemblyInfoInputs.cache
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\Debug\netstandard2.0\Edl.AssemblyInfo.cs
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\Debug\netstandard2.0\Edl.csproj.CoreCompileInputs.cache
+D:\G_Dragon\Wacke\WackeClient\EDL\obj\Debug\netstandard2.0\Edl.dll
+D:\G_Dragon\Wacke\Sahara\EDL\bin\Debug\netstandard2.0\Edl.deps.json
+D:\G_Dragon\Wacke\Sahara\EDL\bin\Debug\netstandard2.0\Edl.dll
+D:\G_Dragon\Wacke\Sahara\EDL\obj\Debug\netstandard2.0\Edl.csproj.AssemblyReference.cache
+D:\G_Dragon\Wacke\Sahara\EDL\obj\Debug\netstandard2.0\Edl.GeneratedMSBuildEditorConfig.editorconfig
+D:\G_Dragon\Wacke\Sahara\EDL\obj\Debug\netstandard2.0\Edl.AssemblyInfoInputs.cache
+D:\G_Dragon\Wacke\Sahara\EDL\obj\Debug\netstandard2.0\Edl.AssemblyInfo.cs
+D:\G_Dragon\Wacke\Sahara\EDL\obj\Debug\netstandard2.0\Edl.csproj.CoreCompileInputs.cache
+D:\G_Dragon\Wacke\Sahara\EDL\obj\Debug\netstandard2.0\Edl.dll
